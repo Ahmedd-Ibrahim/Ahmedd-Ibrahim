@@ -5,8 +5,8 @@
 ## What I do best
 
 - **Laravel backends and APIs:** versioned REST APIs, Sanctum/OAuth authentication, queues and notifications, clean architecture
-- **Payments and third-party integrations:** payment gateways (MyFatoorah, idempotent payments), Zoho Books and Zoho CRM, POS systems with Shopify
-- **SaaS and multi-tenant systems:** shipped production work at BIM Ventures (2022 to 2025) and led a team
+- **Payments and third-party integrations:** payment gateways (MyFatoorah, idempotent payments), Zoho Books, and Shopify with POS systems
+- **SaaS and multi-tenant systems:** production work at BIM Ventures (2022 to 2025), where I also led a team
 - **Open-source Laravel packages:** published and maintained on GitHub (below)
 
 ## Stack
@@ -28,4 +28,4 @@ PHP, Laravel, Livewire, Alpine.js, MySQL, PostgreSQL, Redis, Docker, GitHub Acti
 
 ## Contact
 
-0ahmedibrahem@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ahmed-ibrahim-2701179b) | 0ahmedibrahem@gmail.com
